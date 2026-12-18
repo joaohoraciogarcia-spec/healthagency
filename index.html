@@ -1141,6 +1141,18 @@ footer {
   .process-grid { grid-template-columns: 1fr; }
   .about-stat-card .num { font-size: 2.4rem; }
 }
+
+/* ─── BLOG (artigos do blog no Base44) ─── */
+.blog-home { background: var(--white); }
+.blog-home-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+.blog-card { display: flex; flex-direction: column; background: var(--off); border: 1px solid var(--light-gray); border-radius: 14px; padding: 28px; text-decoration: none; transition: box-shadow 0.3s, transform 0.3s; }
+.blog-card:hover { box-shadow: 0 12px 36px rgba(10,37,64,0.10); transform: translateY(-3px); }
+.blog-card-cat { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal); }
+.blog-card-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; line-height: 1.25; color: var(--navy); margin-top: 12px; }
+.blog-card-excerpt { font-size: 0.88rem; line-height: 1.7; color: var(--muted); margin-top: 12px; flex: 1; }
+.blog-card-more { font-size: 0.82rem; font-weight: 600; color: var(--petrol); margin-top: 20px; }
+@media (max-width: 900px) { .blog-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -1618,6 +1630,38 @@ footer {
       <summary>Vocês atendem fora do RS e de SC?</summary>
       <p>Sim, de forma remota. O atendimento presencial é concentrado no Rio Grande do Sul e em Santa Catarina.</p>
     </details>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-home" id="blog">
+  <div class="blog-home-head">
+    <div>
+      <div class="section-tag">Blog</div>
+      <h2>Conteúdo para médicos que querem ser <em>encontrados</em></h2>
+      <p class="section-lead">Artigos sobre SEO, publicidade médica e presença digital, escritos para quem atende pacientes.</p>
+    </div>
+    <a href="https://health-agency-blog-e2456988.base44.app" class="btn-primary">Ver todos os artigos</a>
+  </div>
+  <div class="blog-grid">
+    <a class="blog-card fade-in" href="https://health-agency-blog-e2456988.base44.app/artigos/como-o-paciente-procura-um-medico-no-google">
+      <span class="blog-card-cat">SEO para médicos</span>
+      <h3 class="blog-card-title">Como o paciente procura um médico no Google — e o que faz ele escolher você</h3>
+      <p class="blog-card-excerpt">Antes da primeira consulta, o paciente pesquisa. Entenda o caminho que ele percorre no Google e os pontos que fazem um médico ser encontrado e escolhido com confiança.</p>
+      <span class="blog-card-more">Ler artigo →</span>
+    </a>
+    <a class="blog-card fade-in" href="https://health-agency-blog-e2456988.base44.app/artigos/publicidade-medica-resolucao-cfm-2336">
+      <span class="blog-card-cat">Publicidade médica</span>
+      <h3 class="blog-card-title">Publicidade médica: o que a Resolução CFM 2.336/2023 permite e o que continua proibido</h3>
+      <p class="blog-card-excerpt">A resolução ampliou o que o médico pode divulgar, mas manteve limites claros. Um guia prático para comunicar com segurança, sem sensacionalismo e sem promessa de resultado.</p>
+      <span class="blog-card-more">Ler artigo →</span>
+    </a>
+    <a class="blog-card fade-in" href="https://health-agency-blog-e2456988.base44.app/artigos/site-e-blog-medico-alem-do-instagram">
+      <span class="blog-card-cat">Presença digital</span>
+      <h3 class="blog-card-title">Site e blog: por que o médico não deve depender só do Instagram</h3>
+      <p class="blog-card-excerpt">Redes sociais ajudam, mas não substituem uma estrutura digital própria. Veja por que site e blog continuam sendo a base de uma presença digital sólida para médicos.</p>
+      <span class="blog-card-more">Ler artigo →</span>
+    </a>
   </div>
 </section>
 
