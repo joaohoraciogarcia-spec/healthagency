@@ -1141,6 +1141,94 @@ footer {
   .process-grid { grid-template-columns: 1fr; }
   .about-stat-card .num { font-size: 2.4rem; }
 }
+
+/* ─── QUEM CONDUZ (João Horácio) ─── */
+.founder { background: white; position: relative; overflow: hidden; }
+.founder-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.founder-media { position: relative; }
+.founder-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(10,37,64,0.22);
+}
+.founder-media::after {
+  content: '';
+  position: absolute;
+  left: -14px; bottom: -14px;
+  width: 120px; height: 120px;
+  border-left: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  border-radius: 0 0 0 16px;
+  pointer-events: none;
+}
+.founder-text h2 { margin-bottom: 8px; }
+.founder-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--navy);
+  margin-top: 18px;
+}
+.founder-role { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+.founder-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+.founder-stat {
+  background: var(--off);
+  border-radius: 10px;
+  padding: 16px 14px;
+  border-top: 2px solid var(--teal);
+}
+.founder-stat .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.1rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--navy);
+}
+.founder-stat .desc { font-size: 0.74rem; line-height: 1.45; color: var(--muted); margin-top: 6px; }
+.founder-system {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+  padding: 16px 18px;
+  border: 1px solid var(--light-gray);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.founder-system:hover { border-color: var(--teal); transform: translateY(-2px); }
+.founder-system .sys-tag {
+  font-size: 0.66rem; font-weight: 600; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--teal);
+}
+.founder-system .sys-name { font-size: 0.95rem; font-weight: 600; color: var(--navy); margin-top: 2px; }
+.founder-system .sys-desc { font-size: 0.8rem; line-height: 1.5; color: var(--muted); margin-top: 2px; }
+.founder-system .sys-arrow { margin-left: auto; color: var(--teal); font-size: 1.2rem; }
+.founder-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+.founder-btns .btn-ghost { color: var(--navy); border-color: rgba(10,37,64,0.25); }
+.founder-btns .btn-ghost:hover { color: var(--teal); border-color: var(--teal); }
+@media (max-width: 900px) {
+  .founder-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 600px) {
+  .founder-stats { grid-template-columns: 1fr; }
+  .founder-btns { flex-direction: column; }
+  .founder-btns a { justify-content: center; }
+}
 </style>
 </head>
 <body>
@@ -1357,6 +1445,40 @@ footer {
       <div>
         <div class="service-name">Serviços complementares sob proposta</div>
         <div class="service-desc">Social media, tráfego pago e branding podem entrar no projeto conforme objetivo, escopo e investimento. A verba de mídia, quando houver, é separada da remuneração da agência.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUEM CONDUZ -->
+<section class="founder" id="quem-conduz">
+  <div class="founder-grid">
+    <div class="founder-media fade-in">
+      <img src="joao-horacio-diagnostico-autoridade-medica.jpg" width="1200" height="640" loading="lazy" alt="João Horácio Garcia Filho, da Health Agency, no material do Diagnóstico de Autoridade Médica">
+    </div>
+    <div class="founder-text fade-in stagger-2">
+      <div class="section-tag">Quem conduz o seu projeto</div>
+      <h2>Estratégia de marketing a serviço da sua <em>autoridade médica</em></h2>
+      <div class="founder-name">João Horácio Garcia Filho</div>
+      <div class="founder-role">Mercadólogo · Estrategista de negócios · JH Marketeer Strategy 360º</div>
+      <p class="section-lead">Ajudo profissionais a aumentarem sua reputação online e a percepção de autoridade na sua especialidade médica.</p>
+      <p class="section-lead" style="margin-top:12px">A Health Agency nasceu em 2018 para atender o Centro Clínico Mãe de Deus, em Porto Alegre. Hoje acompanhamos médicos especialistas de várias áreas, com clínicas e consultórios no RS e em SC.</p>
+      <div class="founder-stats">
+        <div class="founder-stat"><div class="num">+8</div><div class="desc">anos de experiência no segmento da saúde</div></div>
+        <div class="founder-stat"><div class="num">+20</div><div class="desc">anos de experiência com marketing</div></div>
+        <div class="founder-stat"><div class="num">+180</div><div class="desc">médicos atendidos</div></div>
+      </div>
+      <a class="founder-system" href="https://healthcontentsystem.com.br/" target="_blank" rel="noopener">
+        <div>
+          <div class="sys-tag">Gestão do conteúdo</div>
+          <div class="sys-name">Health Content System</div>
+          <div class="sys-desc">Nossa plataforma para criar, planejar, gerenciar e aprovar os conteúdos de profissionais e clínicas da saúde.</div>
+        </div>
+        <span class="sys-arrow" aria-hidden="true">↗</span>
+      </a>
+      <div class="founder-btns">
+        <a class="btn-primary" href="#diagnostic">Quero meu Diagnóstico</a>
+        <a class="btn-ghost" href="https://joao-horacio-site.vercel.app/" target="_blank" rel="noopener">Conheça minha trajetória</a>
       </div>
     </div>
   </div>
