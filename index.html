@@ -1229,6 +1229,44 @@ footer {
   .founder-btns { flex-direction: column; }
   .founder-btns a { justify-content: center; }
 }
+
+/* ─── PORTFÓLIO ─── */
+.portfolio { background: white; }
+.pf-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
+.pf-head .section-tag { justify-content: center; }
+.pf-head .section-lead { margin: 16px auto 0; }
+.pf-marquee { position: relative; overflow: hidden; margin: 0 -5vw 64px; padding: 8px 0; }
+.pf-marquee::before, .pf-marquee::after {
+  content: ''; position: absolute; top: 0; bottom: 0; width: 12vw; z-index: 2; pointer-events: none;
+}
+.pf-marquee::before { left: 0; background: linear-gradient(90deg, white, rgba(255,255,255,0)); }
+.pf-marquee::after { right: 0; background: linear-gradient(-90deg, white, rgba(255,255,255,0)); }
+.pf-track { display: flex; width: max-content; animation: pf-scroll 55s linear infinite; }
+.pf-marquee:hover .pf-track { animation-play-state: paused; }
+.pf-set { display: flex; gap: 20px; padding-right: 20px; }
+.pf-logo {
+  width: 200px; height: 110px; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  background: white; border: 1px solid var(--light-gray); border-radius: 12px; padding: 14px 22px;
+}
+.pf-logo img { max-width: 100%; max-height: 78px; object-fit: contain; display: block; }
+@keyframes pf-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.pf-sub { font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em; color: var(--navy); text-align: center; margin-bottom: 24px; }
+.pf-pages { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; max-width: 1240px; margin: 0 auto; }
+.pf-page { margin: 0; border-radius: 14px; overflow: hidden; background: var(--off); border: 1px solid var(--light-gray); transition: transform 0.25s, box-shadow 0.25s; }
+.pf-page:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(10,37,64,0.12); }
+.pf-page img { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) { .pf-pages { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 600px) {
+  .pf-logo { width: 160px; height: 92px; }
+  .pf-pages { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin: 0 -5vw; padding: 0 5vw 8px; }
+  .pf-page { flex: 0 0 82%; scroll-snap-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-track { animation: none; width: auto; }
+  .pf-set { flex-wrap: wrap; justify-content: center; padding: 0 5vw; }
+  .pf-set[aria-hidden] { display: none; }
+}
 </style>
 </head>
 <body>
@@ -1619,6 +1657,65 @@ footer {
         <div class="project-result">Nosso trabalho individual com médicos cresceu por indicação — um sinal de confiança que tratamos como responsabilidade: acompanhar poucos clientes, com proximidade e estratégia.</div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- PORTFÓLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="pf-head fade-in">
+    <div class="section-tag">Portfólio</div>
+    <h2>Alguns clientes e <em>páginas construídas</em></h2>
+    <p class="section-lead">Médicos, clínicas, hospitais e laboratórios que confiaram na Health Agency, e alguns dos sites que construímos para eles.</p>
+  </div>
+  <div class="pf-marquee" aria-label="Logos de clientes">
+    <div class="pf-track">
+      <div class="pf-set">
+        <div class="pf-logo"><img src="portfolio/logos/centro-clinico-mae-de-deus.webp" alt="Centro Clínico Mãe de Deus" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/hospital-mae-de-deus.webp" alt="Hospital Mãe de Deus" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/hospital-moinhos-de-vento.webp" alt="Hospital Moinhos de Vento" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/laboratorio-weinmann.webp" alt="Laboratório Weinmann" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/centro-intimo-da-mulher.webp" alt="Centro Íntimo da Mulher" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/centro-cirurgia-da-coluna.webp" alt="Centro de Cirurgia da Coluna" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/fisioforma.webp" alt="Clínica Fisioforma" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/regenerar.webp" alt="Regenerar, Centro de Medicina da Dor" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/clinica-wageck.webp" alt="Clínica Wageck" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-ernesto-bettio.webp" alt="Dr. Ernesto Bettio" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-michel-manica.webp" alt="Dr. Michel Manica" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-tobias-ludwig.webp" alt="Dr. Tobias Ludwig" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-marcelo-reis.webp" alt="Dr. Marcelo Reis" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dra-liana-pilau-de-abreu.webp" alt="Dra. Liana Pilau de Abreu" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dra-rebeca-regert.webp" alt="Dra. Rebeca Regert" loading="lazy"></div>
+      </div>
+      <div class="pf-set" aria-hidden="true">
+        <div class="pf-logo"><img src="portfolio/logos/centro-clinico-mae-de-deus.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/hospital-mae-de-deus.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/hospital-moinhos-de-vento.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/laboratorio-weinmann.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/centro-intimo-da-mulher.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/centro-cirurgia-da-coluna.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/fisioforma.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/regenerar.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/clinica-wageck.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-ernesto-bettio.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-michel-manica.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-tobias-ludwig.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dr-marcelo-reis.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dra-liana-pilau-de-abreu.webp" alt="" loading="lazy"></div>
+        <div class="pf-logo"><img src="portfolio/logos/dra-rebeca-regert.webp" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+  <div class="pf-sub">Páginas construídas</div>
+  <div class="pf-pages">
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/centro-cirurgia-da-coluna.webp" width="750" height="750" alt="Site de Centro de Cirurgia da Coluna, Dr. Ernani Abreu construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/centro-intimo-da-mulher.webp" width="750" height="750" alt="Site de Centro Íntimo da Mulher, Dr. João Brito Jaenisch construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/dr-ernesto-bettio.webp" width="750" height="750" alt="Site de Dr. Ernesto Bettio, Cirurgia Vascular construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/dra-rebeca-regert.webp" width="750" height="750" alt="Site de Dra. Rebeca Regert, Cirurgia Vascular e Endovascular construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/dra-liana-pilau-de-abreu.webp" width="750" height="750" alt="Site de Dra. Liana Pilau de Abreu, Médica Psiquiatra construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/centro-clinico-mae-de-deus.webp" width="750" height="750" alt="Site de Centro Clínico Mãe de Deus, Porto Alegre construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/regenerar.webp" width="750" height="750" alt="Site de Regenerar, Centro de Medicina da Dor construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/clinica-wageck.webp" width="750" height="750" alt="Site de Clínica Wageck, Ortopedia e Traumatologia construído pela Health Agency" loading="lazy"></figure>
+      <figure class="pf-page fade-in"><img src="portfolio/paginas/dr-tobias-ludwig.webp" width="750" height="750" alt="Site de Dr. Tobias Ludwig, Neurocirurgia construído pela Health Agency" loading="lazy"></figure>
   </div>
 </section>
 
